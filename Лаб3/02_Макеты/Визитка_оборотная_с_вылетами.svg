@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94mm" height="54mm" viewBox="0 0 940 540"><style>
+      text { font-family: 'Noto Sans', sans-serif; fill: #181618; }
+      .serif { font-family: 'Noto Serif', serif; }
+      .mono { font-family: 'DejaVu Sans Mono', monospace; }
+      .caps { letter-spacing: 3px; }
+    </style><rect width="940" height="540" fill="#EFEFEB"/><g transform="translate(720 40) scale(1.5)">
+      <path d="M6 6 H48 C39 24 34 44 37 62 C25 58 15 69 6 94 Z" fill="#B75C4C"/><path d="M94 6 H52 C61 24 66 44 63 62 C75 58 85 69 94 94 Z" fill="#B75C4C"/>
+      <circle cx="50" cy="27" r="5" fill="#181618"/>
+    </g><text x="60" y="105" class="serif" font-size="43">Анна Ветрова</text>
+      <text x="60" y="145" font-size="17" letter-spacing="2" fill="#686360" style="fill:#686360">ДИРЕКТОР ПО РАЗВИТИЮ</text>
+      <line x1="60" y1="192" x2="880" y2="192" stroke="#181618" stroke-width="1"/>
+      <text x="60" y="250" font-size="22">+7 000 000-00-00</text>
+      <text x="60" y="292" font-size="22">hello@ariya-theatre.example</text>
+      <text x="60" y="334" font-size="22">ariya-theatre.example</text>
+      <text x="60" y="448" class="mono" font-size="16" fill="#686360" style="fill:#686360">УСЛОВНЫЙ ТЕАТР · УЧЕБНЫЙ МАКЕТ</text>
+      <text x="60" y="480" class="mono" font-size="16" fill="#686360" style="fill:#686360">90 × 50 ММ · ВЫЛЕТЫ 2 ММ</text></svg>

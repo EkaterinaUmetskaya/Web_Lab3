@@ -1,0 +1,33 @@
+{
+  "color": {
+    "ink": "#181618",
+    "ivory": "#EFEFEB",
+    "terracotta": "#B75C4C",
+    "terracotta-dark": "#71362E",
+    "grey": "#686360",
+    "pale": "#E5CFC8",
+    "white": "#FFFFFF"
+  },
+  "font": {
+    "display": "Noto Serif",
+    "text": "Noto Sans",
+    "meta": "DejaVu Sans Mono"
+  },
+  "space": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "32px",
+    "xl": "64px",
+    "xxl": "96px"
+  },
+  "grid": {
+    "desktop-columns": 12,
+    "mobile-columns": 4,
+    "gutter": "24px"
+  },
+  "motion": {
+    "reveal-ms": 700,
+    "easing": "cubic-bezier(0.65, 0, 0.35, 1)"
+  }
+}

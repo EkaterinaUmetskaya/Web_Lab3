@@ -1,0 +1,21 @@
+/* АРИЯ · дизайн-токены · версия 1.0 */
+:root {
+  --ariya-ink: #181618;
+  --ariya-ivory: #EFEFEB;
+  --ariya-terracotta: #B75C4C;
+  --ariya-terracotta-dark: #71362E;
+  --ariya-grey: #686360;
+  --ariya-pale: #E5CFC8;
+  --ariya-white: #FFFFFF;
+  --ariya-font-display: 'Noto Serif', Georgia, serif;
+  --ariya-font-text: 'Noto Sans', Arial, sans-serif;
+  --ariya-font-meta: 'DejaVu Sans Mono', monospace;
+  --ariya-space-1: 4px;
+  --ariya-space-2: 8px;
+  --ariya-space-3: 16px;
+  --ariya-space-4: 32px;
+  --ariya-space-5: 64px;
+  --ariya-space-6: 96px;
+  --ariya-motion-reveal: 700ms;
+  --ariya-ease: cubic-bezier(.65, 0, .35, 1);
+}

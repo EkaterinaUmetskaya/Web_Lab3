@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184mm" height="74mm" viewBox="0 0 184 74"><style>
+      text { font-family: 'Noto Sans', sans-serif; fill: #181618; }
+      .serif { font-family: 'Noto Serif', serif; }
+      .mono { font-family: 'DejaVu Sans Mono', monospace; }
+      .caps { letter-spacing: 3px; }
+    </style><rect width="184" height="74" fill="#EFEFEB"/><rect width="48" height="74" fill="#B75C4C"/><g transform="translate(7 9) scale(0.34)">
+      <path d="M6 6 H48 C39 24 34 44 37 62 C25 58 15 69 6 94 Z" fill="#EFEFEB"/><path d="M94 6 H52 C61 24 66 44 63 62 C75 58 85 69 94 94 Z" fill="#EFEFEB"/>
+      <circle cx="50" cy="27" r="5" fill="#EFEFEB"/>
+    </g><text x="24" y="54" text-anchor="middle" class="mono" font-size="3.2" fill="#EFEFEB" style="fill:#EFEFEB">ВХОДНОЙ БИЛЕТ</text>
+      <text x="24" y="61" text-anchor="middle" class="mono" font-size="2.4" fill="#EFEFEB" style="fill:#EFEFEB">18 ДЕК · 19:00</text>
+      <text x="58" y="14" class="serif" font-size="10">ТОСКА</text>
+      <text x="58" y="22" font-size="3.4" letter-spacing=".7">ДЖАКОМО ПУЧЧИНИ</text>
+      <text x="58" y="34" class="mono" font-size="3">БОЛЬШАЯ СЦЕНА · ПАРТЕР</text>
+      <text x="58" y="44" font-size="4.5">Ряд 8 · Место 12</text>
+      <text x="58" y="58" class="mono" font-size="2.7" fill="#686360" style="fill:#686360">18 ДЕКАБРЯ 2026 · НАЧАЛО 19:00</text>
+      <line x1="151" y1="6" x2="151" y2="68" stroke="#181618" stroke-dasharray="2 2"/>
+      <text x="162" y="16" class="mono" font-size="2.5">КОНТРОЛЬ</text>
+      <text x="162" y="30" class="serif" font-size="5">8 / 12</text>
+      <text x="162" y="38" class="mono" font-size="2.3">РЯД / МЕСТО</text>
+      <text x="162" y="60" class="mono" font-size="2">AR18121900</text></svg>
